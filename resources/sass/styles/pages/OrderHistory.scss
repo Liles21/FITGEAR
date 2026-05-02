@@ -1,0 +1,607 @@
+// OrderHistory Page Styles
+
+.order-history-page {
+    padding: 32px 0 48px;
+
+    .order-history-title {
+        font-size: 32px;
+        font-weight: 700;
+        margin-bottom: 24px;
+    }
+
+    .orders-empty {
+        padding: 56px 24px 64px;
+        text-align: center;
+        max-width: 680px;
+        margin: 0 auto;
+
+        .orders-empty-icon {
+            margin: 0 auto 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #9ca3af;
+        }
+
+        h2 {
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+
+        p {
+            margin: 0 0 24px;
+            color: #6b7280;
+            font-size: 15px;
+        }
+
+        .primary-btn {
+            margin-top: 8px;
+        }
+    }
+
+    .orders-empty--auth {
+        max-width: 720px;
+    }
+
+    .orders-list-card {
+        padding: 0;
+
+        .order-row {
+            background: #ffffff;
+            padding: 18px 24px 20px;
+            border-radius: 24px;
+            box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+            transition: box-shadow 0.15s ease, transform 0.15s ease;
+
+            & + .order-row {
+                margin-top: 14px;
+            }
+
+            &:hover {
+                box-shadow: 0 18px 40px rgba(15, 23, 42, 0.12);
+                transform: translateY(-2px);
+                background: #fafbfc;
+            }
+
+            .order-row-header {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 6px 4px 10px;
+
+                .order-main {
+                    .order-number {
+                        font-size: 18px;
+                        font-weight: 600;
+                        margin-bottom: 4px;
+                    }
+
+                    .order-meta {
+                        display: flex;
+                        flex-wrap: wrap;
+                        gap: 10px;
+                        font-size: 13px;
+                        color: #6b7280;
+
+                        .meta-item {
+                            display: inline-flex;
+                            align-items: center;
+                            gap: 4px;
+
+                            .meta-icon {
+                                width: 14px;
+                                height: 14px;
+                                color: #64748b;
+                                flex-shrink: 0;
+                            }
+                        }
+                    }
+                }
+
+                .order-status-pill {
+                    padding: 6px 14px;
+                    border-radius: 999px;
+                    font-size: 13px;
+                    font-weight: 600;
+                    background: #fef9c3;
+                    color: #92400e;
+
+                    &.completed {
+                        background: #dcfce7;
+                        color: #166534;
+                    }
+
+                    &.processing {
+                        background: #dbeafe;
+                        color: #1d4ed8;
+                    }
+                }
+            }
+
+            .order-row-body {
+                display: flex;
+                flex-direction: column;
+                gap: 14px;
+                padding: 18px 4px 10px;
+                border-top: 1px solid #e5e7eb;
+                border-bottom: 1px solid #e5e7eb;
+
+                .order-item-row {
+                    display: grid;
+                    grid-template-columns: auto minmax(0, 1fr) auto;
+                    gap: 18px;
+                    align-items: end;
+
+                    .order-item-image {
+                        width: 92px;
+                        height: 72px;
+                        border-radius: 14px;
+                        overflow: hidden;
+                        background: #e5e7eb;
+                        align-self: end;
+
+                        img {
+                            width: 100%;
+                            height: 100%;
+                            object-fit: cover;
+                        }
+                    }
+
+                    .order-item-info {
+                        .order-item-name {
+                            font-size: 16px;
+                            font-weight: 600;
+                            margin-bottom: 4px;
+                        }
+
+                        .order-item-quantity {
+                            font-size: 14px;
+                            color: #4b5563;
+                        }
+                    }
+
+                    .order-item-price-wrap {
+                        display: flex;
+                        flex-direction: column;
+                        align-items: flex-end;
+                        gap: 4px;
+                    }
+
+                    .order-item-price {
+                        font-size: 16px;
+                        font-weight: 500;
+                        color: #0f172a;
+                        white-space: nowrap;
+                    }
+
+                    .order-item-total {
+                        font-size: 13px;
+                        font-weight: 600;
+                        color: #475569;
+                        white-space: nowrap;
+                    }
+                }
+            }
+
+            .order-row-footer {
+                display: grid;
+                grid-template-columns: auto minmax(0, 1fr) auto;
+                gap: 16px;
+                align-items: center;
+                padding: 18px 4px 4px;
+                font-size: 14px;
+                color: #475569;
+
+                span:first-child {
+                    grid-column: 1 / 3;
+                }
+
+                .order-row-total {
+                    grid-column: 3;
+                    justify-self: end;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: flex-end;
+                    gap: 4px;
+
+                    .order-row-small {
+                        font-size: 13px;
+                        color: #6b7280;
+                        font-weight: 500;
+                    }
+
+                    .order-row-grand {
+                        font-weight: 700;
+                        color: #0f172a;
+                        font-size: 14px;
+                    }
+                }
+            }
+        }
+    }
+
+    .primary-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 12px 24px;
+        border-radius: 999px;
+        border: none;
+        background-color: #2563eb;
+        color: #ffffff;
+        font-weight: 600;
+        font-size: 15px;
+        text-decoration: none;
+        cursor: pointer;
+        box-shadow: 0 10px 25px rgba(37, 99, 235, 0.35);
+    }
+}
+
+.order-detail-page {
+    padding: 32px 0 48px;
+
+    .back-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 20px;
+        color: #475569;
+        text-decoration: none;
+        font-size: 15px;
+        font-weight: 500;
+
+        &:hover {
+            color: #111827;
+        }
+    }
+
+    .order-detail {
+        background: #ffffff;
+        padding: 32px 36px;
+        border-radius: 20px;
+        box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+
+        .order-detail-header {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 16px;
+            margin-bottom: 32px;
+            padding-bottom: 24px;
+            border-bottom: 2px solid #f0f1f3;
+
+            .detail-kicker {
+                margin: 0 0 8px;
+                font-size: 12px;
+                font-weight: 700;
+                color: #2563eb;
+                text-transform: uppercase;
+                letter-spacing: 0.1em;
+            }
+
+            h1 {
+                margin-bottom: 0;
+                font-size: 32px;
+                font-weight: 800;
+                color: #0f172a;
+            }
+
+            .order-status-pill {
+                padding: 10px 18px;
+                border-radius: 999px;
+                font-size: 13px;
+                font-weight: 700;
+                background: #fef9c3;
+                color: #92400e;
+                white-space: nowrap;
+                text-transform: uppercase;
+                letter-spacing: 0.05em;
+
+                &.completed {
+                    background: #dcfce7;
+                    color: #166534;
+                }
+
+                &.processing {
+                    background: #dbeafe;
+                    color: #1d4ed8;
+                }
+
+                &.pending {
+                    background: #fef9c3;
+                    color: #92400e;
+                }
+            }
+        }
+
+        .order-info {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-bottom: 40px;
+
+            .info-section {
+                padding: 24px;
+                border: 1px solid #e5e7eb;
+                border-radius: 16px;
+                background: #f8fafc;
+                transition: all 0.15s ease;
+
+                &:hover {
+                    background: #ffffff;
+                    border-color: #d1d5db;
+                    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+                }
+
+                h3 {
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                    margin-bottom: 16px;
+                    font-size: 15px;
+                    font-weight: 700;
+                    color: #0f172a;
+
+                    svg {
+                        flex-shrink: 0;
+                        color: #2563eb;
+                        width: 20px;
+                        height: 20px;
+                    }
+                }
+
+                .status {
+                    display: inline-flex;
+                    align-items: center;
+                    padding: 8px 14px;
+                    border-radius: 999px;
+                    font-weight: 600;
+                    font-size: 12px;
+                    margin-bottom: 12px;
+                    text-transform: uppercase;
+                    letter-spacing: 0.05em;
+
+                    &.pending {
+                        background-color: #fff3cd;
+                        color: #856404;
+                    }
+
+                    &.completed {
+                        background-color: #d4edda;
+                        color: #155724;
+                    }
+                }
+
+                .payment-status {
+                    font-weight: 600;
+                    font-size: 14px;
+
+                    &.pending {
+                        color: #92400e;
+                    }
+
+                    &.processing {
+                        color: #1d4ed8;
+                    }
+
+                    &.completed {
+                        color: #166534;
+                    }
+                }
+
+                p {
+                    margin-bottom: 12px;
+                    color: #475569;
+                    font-size: 14px;
+                    line-height: 1.6;
+
+                    &:last-child {
+                        margin-bottom: 0;
+                    }
+
+                    .inline-icon {
+                        position: relative;
+                        top: 2px;
+                        margin-right: 8px;
+                        color: #64748b;
+                        width: 16px;
+                        height: 16px;
+                    }
+                }
+            }
+        }
+
+        .order-items,
+        .order-totals {
+            margin-bottom: 32px;
+
+            h3 {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                margin-bottom: 18px;
+                font-size: 17px;
+                font-weight: 700;
+                color: #0f172a;
+
+                svg {
+                    flex-shrink: 0;
+                    color: #2563eb;
+                    width: 20px;
+                    height: 20px;
+                }
+            }
+
+            table {
+                margin: 0;
+                border-collapse: collapse;
+                width: 100%;
+
+                thead {
+                    background: #f3f4f6;
+                    border-radius: 12px 12px 0 0;
+                }
+
+                thead th {
+                    padding: 14px 16px;
+                    font-size: 12px;
+                    font-weight: 700;
+                    text-transform: uppercase;
+                    letter-spacing: 0.05em;
+                    color: #64748b;
+                    border-bottom: 1px solid #e5e7eb;
+                    text-align: left;
+                }
+
+                tbody td {
+                    padding: 16px;
+                    border-bottom: 1px solid #f0f1f3;
+                    color: #0f172a;
+                    font-size: 14px;
+                }
+
+                tbody tr:last-child td {
+                    border-bottom: none;
+                }
+            }
+
+            .totals-panel {
+                background: linear-gradient(135deg, #f8fafc 0%, #f3f4f6 100%);
+                border: 1px solid #e5e7eb;
+                border-radius: 16px;
+                padding: 24px;
+            }
+
+            .total-row {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 12px 0;
+                border-bottom: 1px solid #e5e7eb;
+                font-size: 14px;
+                color: #475569;
+
+                &.grand-total {
+                    font-weight: 700;
+                    font-size: 18px;
+                    border-bottom: none;
+                    padding: 14px 0 0;
+                    margin-top: 8px;
+                    padding-top: 16px;
+                    border-top: 2px solid #e5e7eb;
+                    color: #0f172a;
+
+                    span:last-child {
+                        color: #2563eb;
+                        font-size: 20px;
+                    }
+                }
+
+                &:last-child {
+                    border-bottom: none;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 1024px) {
+    .order-detail-page {
+        .order-detail {
+            .order-info {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .order-history-page {
+        .orders-list-card {
+            .order-row {
+                padding: 16px 18px 16px;
+
+                .order-row-header {
+                    align-items: flex-start;
+                    gap: 12px;
+
+                    .order-main {
+                        .order-number {
+                            font-size: 18px;
+                        }
+                    }
+
+                    .order-status-pill {
+                        font-size: 13px;
+                    }
+                }
+
+                .order-row-body {
+                    grid-template-columns: 1fr;
+                    align-items: flex-start;
+                    gap: 10px;
+
+                    .order-item-info {
+                        .order-item-name {
+                            font-size: 16px;
+                        }
+
+                        .order-item-quantity {
+                            font-size: 14px;
+                        }
+                    }
+
+                    .order-item-price {
+                        font-size: 16px;
+                        text-align: left;
+                    }
+                }
+
+                .order-row-footer {
+                    font-size: 14px;
+                }
+            }
+        }
+    }
+
+    .order-detail-page {
+        .order-detail {
+            padding: 20px 18px 24px;
+
+            .order-detail-header {
+                flex-direction: column;
+                margin-bottom: 24px;
+                padding-bottom: 18px;
+
+                .order-status-pill {
+                    align-self: flex-start;
+                }
+            }
+
+            .order-info {
+                grid-template-columns: 1fr;
+            }
+
+            .order-items {
+                table {
+                    thead {
+                        display: none;
+                    }
+
+                    tbody tr {
+                        display: grid;
+                        gap: 6px;
+                        padding: 12px 0;
+                    }
+
+                    tbody td {
+                        display: block;
+                        padding: 0;
+                        border-bottom: none;
+                    }
+                }
+            }
+
+        }
+    }
+}

@@ -1,0 +1,14 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="#0f172a"/>
+  <rect x="40" y="40" width="720" height="520" rx="40" fill="url(#grad)"/>
+  <circle cx="260" cy="300" r="110" fill="none" stroke="#bfdbfe" stroke-width="10"/>
+  <rect x="380" y="245" width="170" height="30" rx="15" fill="#bfdbfe"/>
+  <rect x="380" y="295" width="110" height="30" rx="15" fill="#bfdbfe"/>
+  <text x="400" y="355" fill="#eff6ff" font-family="Arial, sans-serif" font-size="28" font-weight="bold">FitGear</text>
+</svg>

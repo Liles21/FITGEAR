@@ -1,0 +1,237 @@
+.admin-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    position: sticky;
+    top: 0;
+    z-index: 90;
+
+    .admin-header-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 16px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .admin-header-logo {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        text-decoration: none;
+
+        .logo-icon {
+            width: 22px;
+            height: 22px;
+            color: #2563eb;
+        }
+
+        .logo-text {
+            font-size: 22px;
+            font-weight: 700;
+            color: #0f172a;
+        }
+    }
+
+    .admin-header-right {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        color: #111827;
+        font-size: 14px;
+
+        .admin-panel-link {
+            font-weight: 500;
+            color: #111827;
+            text-decoration: none;
+
+            &:hover {
+                color: #0f172a;
+            }
+        }
+
+        .admin-notification-button {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            padding: 4px;
+
+            .icon {
+                width: 20px;
+                height: 20px;
+                color: #334155;
+            }
+
+            .icon-badge {
+                position: absolute;
+                top: -4px;
+                right: -8px;
+                min-width: 16px;
+                height: 16px;
+                border-radius: 999px;
+                background-color: #3b82f6;
+                color: #ffffff;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 10px;
+                font-weight: 700;
+            }
+
+            .admin-notification-menu {
+                position: absolute;
+                right: 0;
+                top: 130%;
+                width: 320px;
+                max-height: 400px;
+                background: #ffffff;
+                border-radius: 12px;
+                box-shadow: 0 16px 34px rgba(15, 23, 42, 0.16);
+                border: 1px solid #e5e7eb;
+                padding: 8px;
+                z-index: 60;
+                overflow-y: auto;
+
+                .admin-notification-menu-header {
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    padding: 6px;
+                    font-size: 13px;
+                    font-weight: 700;
+                    color: #111827;
+
+                    .mark-all-read {
+                        border: none;
+                        background: transparent;
+                        color: #2563eb;
+                        font-size: 12px;
+                        cursor: pointer;
+                        font-weight: 600;
+                    }
+                }
+
+                .notification-empty {
+                    color: #6b7280;
+                    font-size: 13px;
+                    padding: 10px 6px;
+                }
+
+                .admin-notification-item {
+                    width: 100%;
+                    border: none;
+                    border-radius: 8px;
+                    padding: 10px;
+                    margin-top: 4px;
+                    background: #ffffff;
+                    cursor: pointer;
+                    text-align: left;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 3px;
+
+                    &:hover {
+                        background: #f3f4f6;
+                    }
+
+                    &.unread {
+                        background: #eff6ff;
+                    }
+
+                    .notification-title {
+                        font-size: 12px;
+                        font-weight: 700;
+                        color: #111827;
+                        line-height: 1.2;
+                    }
+
+                    .notification-message {
+                        font-size: 12px;
+                        color: #4b5563;
+                        line-height: 1.35;
+                    }
+                }
+            }
+        }
+
+        .user-button {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            position: relative;
+            cursor: pointer;
+            padding: 0;
+            border-radius: 0;
+            background: transparent;
+            box-shadow: none;
+
+            &:hover {
+                background-color: transparent;
+            }
+
+            .icon {
+                width: 20px;
+                height: 20px;
+                color: #334155;
+            }
+
+            .caret {
+                width: 15px;
+                height: 15px;
+                color: #64748b;
+            }
+
+            .user-menu {
+                position: absolute;
+                top: 100%;
+                right: 0;
+                margin-top: 8px;
+                background-color: #ffffff;
+                border-radius: 12px;
+                box-shadow: 0 12px 28px rgba(15, 23, 42, 0.12);
+                border: 1px solid #e5e7eb;
+                min-width: 170px;
+                padding: 6px 0;
+                z-index: 50;
+
+                .user-menu-item {
+                    width: 100%;
+                    padding: 8px 14px;
+                    text-align: left;
+                    background: #ffffff;
+                    border: none;
+                    cursor: pointer;
+                    font-size: 14px;
+                    font-weight: 500;
+                    color: #111827;
+                    text-decoration: none;
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                    border-radius: 0;
+
+                    .menu-icon {
+                        width: 16px;
+                        height: 16px;
+                        flex: 0 0 auto;
+                    }
+
+                    &:hover {
+                        background-color: #f3f4f6;
+                    }
+
+                    &.logout-item {
+                        color: #ef4444;
+
+                        &:hover {
+                            background-color: #fff1f2;
+                            color: #dc2626;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
